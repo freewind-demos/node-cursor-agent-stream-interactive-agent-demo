@@ -18,7 +18,7 @@ async function runCursorTurn(options: {
   continueSession: boolean
   log: ReturnType<typeof createInteractionLogger>["log"]
 }): Promise<string> {
-  const args = ["-p", options.message, "--output-format", "stream-json", "--stream-partial-output"]
+  const args = ["-p", options.message, "--output-format", "stream-json", "--stream-partial-output", "--trust", "--force"]
   if (options.continueSession) {
     args.push("--continue")
   }
